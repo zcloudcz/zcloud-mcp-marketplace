@@ -1,0 +1,13 @@
+{
+  "name": "zcloud-marketplace",
+  "description": "zCloud plugins for Claude — website creation workflow.",
+  "owner": { "name": "Martin Zahalka" },
+  "plugins": [
+    {
+      "name": "make-website",
+      "source": "./plugins/make-website",
+      "description": "Guided website creation: structured intake, parallel design variants, SEO basics, publish handoff.",
+      "version": "1.0.0"
+    }
+  ]
+}
