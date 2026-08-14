@@ -1,4 +1,4 @@
-# zcloud-marketplace
+# zcloud-mcp-marketplace
 
 Claude plugin marketplace.
 
@@ -12,4 +12,4 @@ Claude plugin marketplace.
 
 - **claude.ai / Claude Design / Cowork:** Settings → Plugins → Add marketplace →
   *Add from a repository* → paste this repo's URL.
-- **Claude Code:** `/plugin marketplace add zcloudcz/zcloud-marketplace`
+- **Claude Code:** `/plugin marketplace add zcloudcz/zcloud-mcp-marketplace`

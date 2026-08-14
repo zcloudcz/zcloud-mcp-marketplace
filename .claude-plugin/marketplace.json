@@ -1,5 +1,5 @@
 {
-  "name": "zcloud-marketplace",
+  "name": "zcloud-mcp-marketplace",
   "description": "zCloud plugins for Claude — website creation workflow.",
   "owner": { "name": "Martin Zahalka" },
   "plugins": [
