@@ -1,12 +1,20 @@
 {
   "name": "zcloud-mcp-marketplace",
-  "description": "zCloud plugins for Claude — website creation workflow.",
-  "owner": { "name": "Martin Zahalka" },
+  "description": "zCloud plugins for Claude: website creation workflow and the AIgile project board.",
+  "owner": {
+    "name": "Martin Zahalka"
+  },
   "plugins": [
     {
       "name": "make-website",
       "source": "./plugins/make-website",
       "description": "Guided website creation: structured intake, parallel design variants, SEO basics, publish handoff.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "aigile",
+      "source": "./plugins/aigile",
+      "description": "AIgile project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
       "version": "1.0.0"
     }
   ]
