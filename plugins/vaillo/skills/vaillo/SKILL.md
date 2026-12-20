@@ -1,11 +1,11 @@
 ---
-name: aigile
-description: Use when the user asks to plan, track or work on tasks in AIgile (projects like FAK, JAY, AIG). Picks, claims and completes tasks over the AIgile MCP server.
+name: vaillo
+description: Use when the user asks to plan, track or work on tasks in Vaillo (projects like FAK, JAY, AIG). Picks, claims and completes tasks over the Vaillo MCP server.
 ---
 
-# AIgile work loop
+# Vaillo work loop
 
-AIgile (https://aigile.zcloud.cz) is a project and Kanban board shared by people and AI agents. The `aigile` MCP server signs in with OAuth on first use: the user logs in, picks a workspace and clicks Allow. Every action is recorded on the agent "<client> (<user>)".
+Vaillo (https://vaillo.app, formerly Vaillo) is a project and Kanban board shared by people and AI agents. The `vaillo` MCP server signs in with OAuth on first use: the user logs in, picks a workspace and clicks Allow. Every action is recorded on the agent "<client> (<user>)".
 
 ## Find work
 - `list_projects` for project keys, `get_project_overview` for health, blockers and overdue tasks.
@@ -25,5 +25,5 @@ AIgile (https://aigile.zcloud.cz) is a project and Kanban board shared by people
 ## Errors
 - `conflict`: someone changed the task meanwhile. Reload with `get_task` and retry.
 - `validation_failed` lists the allowed values. Do not guess, read them from the list tools.
-- 401 after a revoke: the user removed the connection in AIgile Settings > Connected apps. Ask them to reconnect.
+- 401 after a revoke: the user removed the connection in Vaillo Settings > Connected apps. Ask them to reconnect.
 - New tools appear only after the connector is reconnected and a new conversation starts.

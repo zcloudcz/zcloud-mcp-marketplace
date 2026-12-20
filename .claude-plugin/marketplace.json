@@ -1,6 +1,6 @@
 {
   "name": "zcloud-mcp-marketplace",
-  "description": "zCloud apps for Claude: Fakvio, Keliqo, AIgile and zDrive as MCP connectors with OAuth sign-in.",
+  "description": "zCloud apps for Claude: Fakvio, Keliqo, Vaillo and zDrive as MCP connectors with OAuth sign-in.",
   "owner": {
     "name": "Martin Zahalka"
   },
@@ -18,10 +18,10 @@
       "version": "1.0.0"
     },
     {
-      "name": "aigile",
-      "source": "./plugins/aigile",
-      "description": "AIgile project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
-      "version": "1.0.0"
+      "name": "vaillo",
+      "source": "./plugins/vaillo",
+      "description": "Vaillo project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
+      "version": "1.1.0"
     },
     {
       "name": "zdrive",

@@ -1,0 +1,9 @@
+{
+  "name": "vaillo",
+  "description": "Vaillo project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
+  "author": {
+    "name": "Martin Zahalka"
+  },
+  "homepage": "https://vaillo.app",
+  "version": "1.1.0"
+}

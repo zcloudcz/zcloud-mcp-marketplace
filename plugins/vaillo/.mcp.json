@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "aigile": {
+    "vaillo": {
       "type": "http",
       "url": "https://mcp.aigile.zcloud.cz/mcp"
     }

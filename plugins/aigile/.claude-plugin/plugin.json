@@ -1,9 +1,0 @@
-{
-  "name": "aigile",
-  "description": "AIgile project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
-  "author": {
-    "name": "Martin Zahalka"
-  },
-  "homepage": "https://aigile.zcloud.cz",
-  "version": "1.0.0"
-}
