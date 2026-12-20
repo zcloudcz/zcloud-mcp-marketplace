@@ -1,0 +1,9 @@
+{
+  "name": "fakvio",
+  "description": "Fakvio invoicing for Czech freelancers and small companies: issue and send invoices, received invoices, clients, ARES, VAT reports. Remote MCP server with OAuth sign-in.",
+  "author": {
+    "name": "Martin Zahalka"
+  },
+  "homepage": "https://fakvio.cz",
+  "version": "1.0.0"
+}

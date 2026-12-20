@@ -1,0 +1,9 @@
+{
+  "name": "zdrive",
+  "description": "zDrive cloud storage and photos: browse, search, read and upload your files. Remote MCP server with OAuth sign-in.",
+  "author": {
+    "name": "Martin Zahalka"
+  },
+  "homepage": "https://drive.zcloud.cz",
+  "version": "1.0.0"
+}

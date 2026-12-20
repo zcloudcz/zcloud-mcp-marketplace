@@ -1,20 +1,32 @@
 {
   "name": "zcloud-mcp-marketplace",
-  "description": "zCloud plugins for Claude: website creation workflow and the AIgile project board.",
+  "description": "zCloud apps for Claude: Fakvio, Keliqo, AIgile and zDrive as MCP connectors with OAuth sign-in.",
   "owner": {
     "name": "Martin Zahalka"
   },
   "plugins": [
     {
-      "name": "make-website",
-      "source": "./plugins/make-website",
-      "description": "Guided website creation: structured intake, parallel design variants, SEO basics, publish handoff.",
+      "name": "fakvio",
+      "source": "./plugins/fakvio",
+      "description": "Fakvio invoicing for Czech freelancers and small companies: issue and send invoices, received invoices, clients, ARES, VAT reports. Remote MCP server with OAuth sign-in.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "keliqo",
+      "source": "./plugins/keliqo",
+      "description": "Keliqo AI shop assistant: manage the assistant, product catalog, conversations and settings of your e-shop. Remote MCP server with OAuth sign-in.",
       "version": "1.0.0"
     },
     {
       "name": "aigile",
       "source": "./plugins/aigile",
       "description": "AIgile project and Kanban board for people and AI agents: MCP connector (OAuth) and a work-loop skill.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "zdrive",
+      "source": "./plugins/zdrive",
+      "description": "zDrive cloud storage and photos: browse, search, read and upload your files. Remote MCP server with OAuth sign-in.",
       "version": "1.0.0"
     }
   ]

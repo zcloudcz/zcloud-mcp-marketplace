@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keliqo": {
+      "type": "http",
+      "url": "https://app.keliqo.com/mcp"
+    }
+  }
+}

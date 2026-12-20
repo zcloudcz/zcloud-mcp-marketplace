@@ -1,0 +1,9 @@
+{
+  "name": "keliqo",
+  "description": "Keliqo AI shop assistant: manage the assistant, product catalog, conversations and settings of your e-shop. Remote MCP server with OAuth sign-in.",
+  "author": {
+    "name": "Martin Zahalka"
+  },
+  "homepage": "https://keliqo.com",
+  "version": "1.0.0"
+}

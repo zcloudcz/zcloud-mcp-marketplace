@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zdrive": {
+      "type": "http",
+      "url": "https://mcp.drive.zcloud.cz/mcp"
+    }
+  }
+}

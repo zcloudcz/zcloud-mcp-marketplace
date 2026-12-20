@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fakvio": {
+      "type": "http",
+      "url": "https://mcp.fakvio.cz/mcp"
+    }
+  }
+}
