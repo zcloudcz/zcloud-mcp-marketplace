@@ -8,7 +8,7 @@ Claude plugin marketplace with zCloud apps. Every plugin connects a remote MCP s
 |---|---|---|
 | `fakvio` | `https://mcp.fakvio.cz/mcp` | Fakvio invoicing: invoices, received invoices, clients, ARES, VAT reports. |
 | `keliqo` | `https://app.keliqo.com/mcp` | Keliqo AI shop assistant: assistant, catalog, conversations, settings. |
-| `vaillo` | `https://mcp.aigile.zcloud.cz/mcp` | Vaillo (formerly AIgile) project and Kanban board, plus a skill for the agent work loop (next task, claim, heartbeat, comment, complete). |
+| `vaillo` | `https://mcp.vaillo.app/mcp` | Vaillo (formerly AIgile) project and Kanban board, plus a skill for the agent work loop (next task, claim, heartbeat, comment, complete). |
 | `zdrive` | `https://mcp.drive.zcloud.cz/mcp` | zDrive cloud storage and photos: browse, search, read and upload files. |
 
 ## Install
